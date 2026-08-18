@@ -1,7 +1,7 @@
 # 📦 Amazon E-Commerce 360° Business Case Executive Analytics Portfolio
 ### *Pricing, Market Opportunities, Customer Sentiment & Supply Chain Management*
 
-[![Live Demo](https://img.shields.io/badge/Power_BI_Service-Live_Interactive_Demo-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://app.powerbi.com/view?r=eyJrIjoiM2Y1YTFlZTQtYjBiNy00OTE5LTg4ZDktMDNmOWE4MGU0Njg5IiwidCI6IjEyZDZjOWNhLWNmMzItNDRkMi04YmFlLWU2MTFjYmQ2OTQ1OCIsImMiOjl9)
+[![Live Demo](https://img.shields.io/badge/Power_BI_Service-Live_Interactive_Demo-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://app.powerbi.com/view?r=eyJrIjoiM2Y1YTFlZTQtYjBiNy00OTE5LTg4ZDktMDNmOWE4MGU0Njg5IiwidCI6IjEyZDZjOWNhLWNmMzItNDRkMi04YmFlLWU2MTFjYmQ2OTQ1OCIsImMiOjl9&pageName=3dbf8841fe6ae7d8c8b0)
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue?style=for-the-badge&logo=python&logoColor=white)
 ![Power BI Desktop](https://img.shields.io/badge/Power_BI-Desktop-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![DAX](https://img.shields.io/badge/DAX-Data_Analysis_Expressions-yellow?style=for-the-badge)
@@ -11,7 +11,7 @@
 ---
 
 ## 🌟 Live Interactive Dashboard Demo
-👉 **[Click Here to Explore the Full Interactive Power BI Report](https://app.powerbi.com/view?r=eyJrIjoiM2Y1YTFlZTQtYjBiNy00OTE5LTg4ZDktMDNmOWE4MGU0Njg5IiwidCI6IjEyZDZjOWNhLWNmMzItNDRkMi04YmFlLWU2MTFjYmQ2OTQ1OCIsImMiOjl9)**  
+👉 **[Click Here to Explore the Full Interactive Power BI Report](https://app.powerbi.com/view?r=eyJrIjoiM2Y1YTFlZTQtYjBiNy00OTE5LTg4ZDktMDNmOWE4MGU0Njg5IiwidCI6IjEyZDZjOWNhLWNmMzItNDRkMi04YmFlLWU2MTFjYmQ2OTQ1OCIsImMiOjl9&pageName=3dbf8841fe6ae7d8c8b0)**  
 *(No installation or Microsoft account required — fully interactive in your web browser)*
 
 ---
@@ -211,7 +211,7 @@ python import.py
 ### 3. Open Power BI Dashboard
 * Launch **Power BI Desktop**.
 * Open [`projet amazon.pbix`](projet%20amazon.pbix) to explore the data model, DAX measures, and visual interactions.
-* Or open the **[Live Web Version](https://app.powerbi.com/view?r=eyJrIjoiM2Y1YTFlZTQtYjBiNy00OTE5LTg4ZDktMDNmOWE4MGU0Njg5IiwidCI6IjEyZDZjOWNhLWNmMzItNDRkMi04YmFlLWU2MTFjYmQ2OTQ1OCIsImMiOjl9)** directly in your browser.
+* Or open the **[Live Web Version](https://app.powerbi.com/view?r=eyJrIjoiM2Y1YTFlZTQtYjBiNy00OTE5LTg4ZDktMDNmOWE4MGU0Njg5IiwidCI6IjEyZDZjOWNhLWNmMzItNDRkMi04YmFlLWU2MTFjYmQ2OTQ1OCIsImMiOjl9&pageName=3dbf8841fe6ae7d8c8b0)** directly in your browser.
 
 ---
 
