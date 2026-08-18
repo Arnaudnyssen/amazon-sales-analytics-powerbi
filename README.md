@@ -1,17 +1,25 @@
 # 📦 Amazon E-Commerce 360° Business Case Executive Analytics Portfolio
 ### *Pricing, Market Opportunities, Customer Sentiment & Supply Chain Management*
 
+[![Live Demo](https://img.shields.io/badge/Power_BI_Service-Live_Interactive_Demo-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://app.powerbi.com/view?r=eyJrIjoiM2Y1YTFlZTQtYjBiNy00OTE5LTg4ZDktMDNmOWE4MGU0Njg5IiwidCI6IjEyZDZjOWNhLWNmMzItNDRkMi04YmFlLWU2MTFjYmQ2OTQ1OCIsImMiOjl9)
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue?style=for-the-badge&logo=python&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-Desktop-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Power BI Desktop](https://img.shields.io/badge/Power_BI-Desktop-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![DAX](https://img.shields.io/badge/DAX-Data_Analysis_Expressions-yellow?style=for-the-badge)
 ![Pandas](https://img.shields.io/badge/Pandas-Data_Engineering-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![Status](https://img.shields.io/badge/Status-Completed-success?style=for-the-badge)
 
 ---
 
+## 🌟 Live Interactive Dashboard Demo
+👉 **[Click Here to Explore the Full Interactive Power BI Report](https://app.powerbi.com/view?r=eyJrIjoiM2Y1YTFlZTQtYjBiNy00OTE5LTg4ZDktMDNmOWE4MGU0Njg5IiwidCI6IjEyZDZjOWNhLWNmMzItNDRkMi04YmFlLWU2MTFjYmQ2OTQ1OCIsImMiOjl9)**  
+*(No installation or Microsoft account required — fully interactive in your web browser)*
+
+---
+
 ## 👤 Author & Project Metadata
 * **Developed by** : **Arnaud Nyssen** — *Business Intelligence & Analytics Portfolio*
 * **Dataset Scope** : Amazon Marketplace Snapshot | **6,014 Unique Products** | **$432M Monthly Revenue** | **7.89M Monthly Units**
+* **Native Report File** : [`projet amazon.pbix`](projet%20amazon.pbix)
 * **Architecture** : Python Automated ETL Pipeline (Regex / Pandas) ➔ Power BI Relational Star-Schema & DAX Modeling
 
 ---
@@ -39,6 +47,12 @@ flowchart LR
 
 ---
 
+## 🖼️ Dashboard Executive Summary & Navigation
+
+![Summary Page](Screenshots/Screenshot%202026-08-18%20105238.png)
+
+---
+
 ## 🛠️ Data Engineering Pipeline (`Python / Pandas`)
 
 The raw dataset contained extensive string artifacts (e.g. `"$29.99"`, `"4.6 out of 5 stars"`, `"300+ bought in past month"`, `"10k+ bought in past month"`), missing pricing fields, and duplicate product listings.
@@ -62,12 +76,14 @@ The raw dataset contained extensive string artifacts (e.g. `"$29.99"`, `"4.6 out
 
 ---
 
-## 📊 Power BI Dashboard Architecture & Executive Insights
+## 📊 Detailed Business Pages & Insights
 
 ---
 
 ### 💳 1. Pricing & Revenue Management (Finance / FP&A)
 *Focus: Maximizing top-line revenue and protecting unit economics without eroding average selling price.*
+
+![Pricing & Revenue](Screenshots/Screenshot%202026-08-18%20105323.png)
 
 * **Key Metrics** :
   * **Monthly Gross Revenue** : **$431.96M**
@@ -75,7 +91,7 @@ The raw dataset contained extensive string artifacts (e.g. `"$29.99"`, `"4.6 out
   * **Full-Price Revenue Share** : **$214.10M** *(49.6% of total revenue)*
   * **Deep Discount Revenue ($\ge 25\%$)** : **$79.34M** *(18.4% of total revenue)*
 * **Visualizations & Insights** :
-  * **Price Elasticity Curve & Discount Sensitivity (Scatter Plot)** : Evaluates unit velocity against discount levels.
+  * **Price Elasticity Curve & Discount Sensitivity (Scatter Plot)** : Evaluates unit velocity against discount levels across 5 discount tiers.
   * **Discount Tier Breakdown: Revenue vs. Sales Volume & Average Selling Price (ASP)** :
     * Demonstrates **promotional cannibalization** : While discounts between 10-25% boost sales velocity, the Average Selling Price (ASP) drops sharply from **$220.09** (full price) down to **$150.83** (10-25%) and **$95.17** (25-50%).
   * **Dynamic Price Adjustment & Revenue Projection (What-If Parameter)** : Allows executive stakeholders to simulate catalogue revenue adjustments from $-25\%$ to $+25\%$ with real-time DAX recalculation.
@@ -85,6 +101,8 @@ The raw dataset contained extensive string artifacts (e.g. `"$29.99"`, `"4.6 out
 ### 🚀 2. Sales & Market Opportunities (Sales Ops / BDR)
 *Focus: High-yield merchant targeting and organic market capture.*
 
+![Sales & Market Opportunities](Screenshots/Screenshot%202026-08-18%20105249.png)
+
 * **Key Metrics** :
   * **Number of Blue Ocean Targets** : **2,667 products** *(High demand $\ge 500$ units/mo with 0% advertising spend)*
   * **Addressable Organic Revenue** : **$325.32M**
@@ -93,7 +111,7 @@ The raw dataset contained extensive string artifacts (e.g. `"$29.99"`, `"4.6 out
 * **Visualizations & Insights** :
   * **Organic Product Matrix: Customer Rating vs. Sales Volume** : Identifies top-performing organic SKUs.
   * **Demand Channel Segmentation (Donut Chart)** : Quantifies the distribution of the catalogue between Blue Ocean (44.35%), Standard Organic (50.63%), Standard Sponsored (3.96%), and High Demand Sponsored (1.06%).
-  * **Top Priority Vendor Prospecting Targets (Ranking Table)** : Utilizes a custom **Seller Attractiveness Lead Scoring Model** to rank acquisition targets.
+  * **Top Priority Vendor Prospecting Targets (Ranking Table)** : Utilizes a custom **Seller Attractiveness Lead Scoring Model** to rank acquisition targets:
 
 $$\text{Attractiveness Score} = (\text{Monthly Units} \times 0.4) + (\text{Rating} \times 120) + (\min(\text{Reviews}, 50\,000) \times 0.005)$$
 
@@ -101,6 +119,8 @@ $$\text{Attractiveness Score} = (\text{Monthly Units} \times 0.4) + (\text{Ratin
 
 ### 📣 3. Marketing & Customer Sentiment (Growth / SEO)
 *Focus: Social proof compounding, keyword yield, and paid vs. organic acquisition.*
+
+![Marketing & Customer Sentiment](Screenshots/Screenshot%202026-08-18%20105313.png)
 
 * **Key Metrics** :
   * **Total Social Proof Volume** : **37.90M Reviews**
@@ -117,6 +137,8 @@ $$\text{Attractiveness Score} = (\text{Monthly Units} \times 0.4) + (\text{Ratin
 
 ### 📦 4. Operations & Demand Planning (Supply Chain)
 *Focus: Buffer stock forecasting, quality risk mitigation, and Buy Box stockout prevention.*
+
+![Operations & Demand Planning](Screenshots/Screenshot%202026-08-18%20105302.png)
 
 * **Key Metrics** :
   * **30-Day Buffer Stock** : **8.68M units** *(Monthly demand +10% safety margin)*
@@ -188,7 +210,8 @@ python import.py
 
 ### 3. Open Power BI Dashboard
 * Launch **Power BI Desktop**.
-* Open the `.pbix` report file and click **Refresh Data** to connect with `resultat.xlsx` or `amazon_sales_cleaned.csv`.
+* Open [`projet amazon.pbix`](projet%20amazon.pbix) to explore the data model, DAX measures, and visual interactions.
+* Or open the **[Live Web Version](https://app.powerbi.com/view?r=eyJrIjoiM2Y1YTFlZTQtYjBiNy00OTE5LTg4ZDktMDNmOWE4MGU0Njg5IiwidCI6IjEyZDZjOWNhLWNmMzItNDRkMi04YmFlLWU2MTFjYmQ2OTQ1OCIsImMiOjl9)** directly in your browser.
 
 ---
 
